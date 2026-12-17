@@ -1,0 +1,8 @@
+weaviate-client==4.25.1
+ipykernel==7.4.0
+torch==2.7.1
+colpali_engine==0.3.18
+pdf2image==1.17.0
+ipyplot==1.1.2
+openpyxl==3.1.5
+matplotlib==3.11.2
